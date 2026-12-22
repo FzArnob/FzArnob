@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="84" viewBox="0 0 640 84" role="img" aria-label="Ask SyncBot anything about me. The AI on fzarnob.com answers from my profile and the live web">
+<title>Ask SyncBot anything about me. The AI on fzarnob.com answers from my profile and the live web</title>
+<style>
+  .sans{font-family:Geist, Inter, 'Segoe UI Variable Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'Geist Mono', ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, Menlo, monospace}
+  .ring{animation:spin 6s linear infinite;transform-origin:44px 42px} @keyframes spin{to{transform:rotate(360deg)}}
+  .arrow{animation:nudge 1.6s ease-in-out infinite} @keyframes nudge{50%{transform:translateX(5px)}}
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important} }
+</style>
+<defs>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00d3b4"/><stop offset="1" stop-color="#fd2155"/></linearGradient>
+</defs>
+<rect x=".5" y=".5" width="639" height="83" rx="41.5" fill="#0d1118" stroke="rgba(232,238,246,.16)"/>
+<circle class="ring" cx="44" cy="42" r="21" fill="none" stroke="url(#ring)" stroke-width="2.5"/>
+<rect x="33" y="33" width="22" height="17" rx="5" fill="#e9edf3"/>
+<circle cx="40" cy="41.5" r="2.2" fill="#07090d"/><circle cx="48" cy="41.5" r="2.2" fill="#07090d"/>
+<rect x="42.5" y="27" width="3" height="6" rx="1.5" fill="#00d3b4"/>
+<text x="80" y="39" class="sans" font-size="21" font-weight="700" fill="#e9edf3">Ask SyncBot anything about me</text>
+<text x="80" y="61" class="sans" font-size="14" fill="#9ba8ba">The AI on fzarnob.com answers from my profile and the live web</text>
+<text class="arrow sans" x="586" y="50" font-size="26" fill="#00d3b4">→</text>
+</svg>

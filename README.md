@@ -1,23 +1,17 @@
 <a href="https://fzarnob.com">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img alt="Farhan Zaman: Solution Architect and AI Engineer. I build living tools: software with AI at its core." src="assets/hero-light.svg" width="100%">
-  </picture>
+  <img alt="Farhan Zaman: Solution Architect and AI Engineer. I build living tools: software with AI at its core." src="assets/hero.svg" width="100%">
 </a>
 
 <p align="center">
-  <a href="https://fzarnob.com"><img alt="Website" src="https://img.shields.io/badge/fzarnob.com-111827?style=for-the-badge&logo=googlechrome&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/md-farhan-zaman/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:fz.arnob@gmail.com"><img alt="Email" src="https://img.shields.io/badge/fz.arnob@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://fzarnob.com/syncbot"><img alt="Ask my AI" src="https://img.shields.io/badge/Ask_my_AI-D97757?style=for-the-badge&logo=claude&logoColor=white"></a>
-  <a href="https://leetcode.com/u/farhanzamanarnob/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"></a>
-  <a href="https://codeforces.com/profile/farhanzamanarnob"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white"></a>
+  <a href="https://fzarnob.com"><img alt="Website" src="https://img.shields.io/badge/fzarnob.com-0d1118?style=for-the-badge&logo=googlechrome&logoColor=00d3b4"></a>
+  <a href="https://www.linkedin.com/in/md-farhan-zaman/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0d1118?style=for-the-badge&logo=linkedin&logoColor=00d3b4"></a>
+  <a href="mailto:fz.arnob@gmail.com"><img alt="Email" src="https://img.shields.io/badge/fz.arnob@gmail.com-0d1118?style=for-the-badge&logo=gmail&logoColor=00d3b4"></a>
+  <a href="https://fzarnob.com/syncbot"><img alt="Ask my AI" src="https://img.shields.io/badge/Ask_my_AI-0d1118?style=for-the-badge&logo=claude&logoColor=00d3b4"></a>
+  <a href="https://leetcode.com/u/farhanzamanarnob/"><img alt="LeetCode" src="https://img.shields.io/badge/LeetCode-0d1118?style=for-the-badge&logo=leetcode&logoColor=00d3b4"></a>
+  <a href="https://codeforces.com/profile/farhanzamanarnob"><img alt="Codeforces" src="https://img.shields.io/badge/Codeforces-0d1118?style=for-the-badge&logo=codeforces&logoColor=00d3b4"></a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/pulse-dark.svg">
-  <img alt="Live stats: lines of code, contributions in the last year, active days and years shipping software, with a bar for every week." src="assets/pulse-light.svg" width="100%">
-</picture>
+<img alt="Live stats: lines of code, contributions in the last year, active days and years shipping software, with a bar for every week." src="assets/pulse.svg" width="100%">
 
 ```yaml
 # now.yaml
@@ -28,15 +22,15 @@ open_to:   solution architecture · AI engineering · building AI products with 
 ask_me:    agent loops that check their own work · legacy → web migrations · running AI for $0 a month
 ```
 
-## ✦ Living tools
+## Living tools
 
 Software where AI does the thinking work: it plans, builds, checks its own result against what was asked, fixes what's wrong, and keeps going until it's right. These repos are private; each card opens the project's page on my site.
 
 <p align="center">
-  <a href="https://fzarnob.com/work/3d-explainer-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/3d-explainer-studio-dark.svg"><img alt="3D Explainer Studio: topic in, finished 3D explainer video out." src="assets/cards/3d-explainer-studio-light.svg" width="48%"></picture></a>
-  <a href="https://fzarnob.com/work/golpo-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/golpo-studio-dark.svg"><img alt="Golpo Studio: animated Bangla story videos from a three-line idea." src="assets/cards/golpo-studio-light.svg" width="48%"></picture></a>
-  <a href="https://fzarnob.com/work/ai-ink-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/ai-ink-studio-dark.svg"><img alt="AI Ink Studio: drawing-timelapse reels that plan, make and post themselves." src="assets/cards/ai-ink-studio-light.svg" width="48%"></picture></a>
-  <a href="https://fzarnob.com/work/adit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/adit-dark.svg"><img alt="Adit: finds every kill in Valorant footage and cuts a beat-synced montage." src="assets/cards/adit-light.svg" width="48%"></picture></a>
+  <a href="https://fzarnob.com/work/3d-explainer-studio"><img alt="3D Explainer Studio: topic in, finished 3D explainer video out." src="assets/cards/3d-explainer-studio.svg" width="48%"></a>
+  <a href="https://fzarnob.com/work/golpo-studio"><img alt="Golpo Studio: animated Bangla story videos from a three-line idea." src="assets/cards/golpo-studio.svg" width="48%"></a>
+  <a href="https://fzarnob.com/work/ai-ink-studio"><img alt="AI Ink Studio: drawing-timelapse reels that plan, make and post themselves." src="assets/cards/ai-ink-studio.svg" width="48%"></a>
+  <a href="https://fzarnob.com/work/adit"><img alt="Adit: finds every kill in Valorant footage and cuts a beat-synced montage." src="assets/cards/adit.svg" width="48%"></a>
 </p>
 
 <details>
@@ -61,11 +55,11 @@ flowchart LR
 
 </details>
 
-## ✦ Agents and models
+## Agents and models
 
 <p align="center">
-  <a href="https://github.com/FzArnob/fzarnob.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/syncbot-dark.svg"><img alt="SyncBot: the assistant on my site, $0 a month to run. Public repo." src="assets/cards/syncbot-light.svg" width="48%"></picture></a>
-  <a href="https://github.com/FzArnob/Chatbot-Simba"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/simba-dark.svg"><img alt="Simba: my first fine-tune, a support agent for online shops. Public repo." src="assets/cards/simba-light.svg" width="48%"></picture></a>
+  <a href="https://github.com/FzArnob/fzarnob.com"><img alt="SyncBot: the assistant on my site, $0 a month to run. Public repo." src="assets/cards/syncbot.svg" width="48%"></a>
+  <a href="https://github.com/FzArnob/Chatbot-Simba"><img alt="Simba: my first fine-tune, a support agent for online shops. Public repo." src="assets/cards/simba.svg" width="48%"></a>
 </p>
 
 <details>
@@ -86,26 +80,23 @@ flowchart LR
 </details>
 
 <p align="center">
-  <a href="https://fzarnob.com/syncbot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/ask-dark.svg"><img alt="Ask SyncBot anything about me" src="assets/ask-light.svg" width="62%"></picture></a>
+  <a href="https://fzarnob.com/syncbot"><img alt="Ask SyncBot anything about me" src="assets/ask.svg" width="62%"></a>
 </p>
 
-## ✦ Released and open source
+## Released and open source
 
 <p align="center">
-  <a href="https://github.com/FzArnob/cutetube"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cutetube-dark.svg"><img alt="CuteTube: browse YouTube, Instagram, Facebook and TikTok without ads." src="assets/cards/cutetube-light.svg" width="48%"></picture></a>
-  <a href="https://github.com/FzArnob/cute-mute"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/cutemute-dark.svg"><img alt="CuteMute: one key mutes your microphone." src="assets/cards/cutemute-light.svg" width="48%"></picture></a>
-  <a href="https://github.com/FzArnob/silicon-agent"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/silicon-agent-dark.svg"><img alt="Silicon Agent: plans and posts a month of content on local models." src="assets/cards/silicon-agent-light.svg" width="48%"></picture></a>
-  <a href="https://github.com/FzArnob/tally"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/tally-dark.svg"><img alt="Tally: books for small shops and makers." src="assets/cards/tally-light.svg" width="48%"></picture></a>
+  <a href="https://github.com/FzArnob/cutetube"><img alt="CuteTube: browse YouTube, Instagram, Facebook and TikTok without ads." src="assets/cards/cutetube.svg" width="48%"></a>
+  <a href="https://github.com/FzArnob/cute-mute"><img alt="CuteMute: one key mutes your microphone." src="assets/cards/cutemute.svg" width="48%"></a>
+  <a href="https://github.com/FzArnob/silicon-agent"><img alt="Silicon Agent: plans and posts a month of content on local models." src="assets/cards/silicon-agent.svg" width="48%"></a>
+  <a href="https://github.com/FzArnob/tally"><img alt="Tally: books for small shops and makers." src="assets/cards/tally.svg" width="48%"></a>
 </p>
 
-## ✦ The stack, layer by layer
+## The stack, layer by layer
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
-  <img alt="My stack from top to bottom. Ship and run, Product, Agents and Claude, Models, Data." src="assets/stack-light.svg" width="100%">
-</picture>
+<img alt="My stack from top to bottom. Ship and run, Product, Agents and Claude, Models, Data." src="assets/stack.svg" width="100%">
 
-## ✦ career.log
+## career.log
 
 ```console
 $ git log --oneline --graph career

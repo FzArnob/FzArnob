@@ -2,15 +2,13 @@
   "login": "FzArnob",
   "name": "Farhan Zaman",
   "site": "https://fzarnob.com",
-  "pill": "Open to architecture & AI work",
-  "roles": "Solution Architect · AI Engineer",
-  "where": "Sr. Software Engineer @ BJIT Group · Dhaka, Bangladesh",
+  "kicker": "Farhan Zaman · Solution Architect & AI Engineer",
   "headline": [
-    "I build ",
-    "living tools",
-    ":",
-    "software with AI at its core."
+    "I build {living tools}:",
+    "software with AI",
+    "at its core."
   ],
+  "meta": "Senior Software Engineer at BJIT Group · Dhaka, Bangladesh",
   "loop": [
     "plan",
     "build",
@@ -18,54 +16,6 @@
     "fix",
     "ship"
   ],
-  "terminal": {
-    "title": "claude · 3d-explainer-studio",
-    "command": "explain \"Why do cats land on their feet?\"",
-    "steps": [
-      {
-        "icon": "◆",
-        "tone": "violet",
-        "label": "research",
-        "text": "12 sources · 4 claims checked"
-      },
-      {
-        "icon": "◆",
-        "tone": "violet",
-        "label": "script",
-        "text": "58 s narration · 9 shots"
-      },
-      {
-        "icon": "◆",
-        "tone": "violet",
-        "label": "build",
-        "text": "shot 04 → Three.js scene"
-      },
-      {
-        "icon": "◇",
-        "tone": "amber",
-        "label": "check",
-        "text": "contact sheet: tail leaves frame"
-      },
-      {
-        "icon": "◆",
-        "tone": "violet",
-        "label": "fix",
-        "text": "camera dolly 0.8 → 1.2, re-render"
-      },
-      {
-        "icon": "✓",
-        "tone": "green",
-        "label": "check",
-        "text": "9 / 9 shots pass"
-      },
-      {
-        "icon": "✓",
-        "tone": "green",
-        "label": "ship",
-        "text": "short.mp4 · thumb.png · upload.txt"
-      }
-    ]
-  },
   "lines_of_code": {
     "label": "lines of code, all-time",
     "since": "2026-12-07",
@@ -239,7 +189,7 @@
       "name": "SyncBot",
       "group": "models-agents",
       "status": "Live",
-      "tagline": "The assistant on my site. Every question goes to the fastest free model with quota left; if all are busy, one runs in your browser.",
+      "tagline": "The assistant on my site. Each question goes to the fastest free model with quota left, or to one in your browser.",
       "metric": {
         "value": "$0",
         "label": "a month to run, on free tiers"
