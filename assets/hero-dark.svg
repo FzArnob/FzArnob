@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="460" viewBox="0 0 1280 460" role="img" aria-label="Farhan Zaman: Solution Architect · AI Engineer. I build living tools:software with AI at its core.">
+<title>Farhan Zaman: Solution Architect · AI Engineer. I build living tools:software with AI at its core.</title>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#11161f"/></linearGradient>
+  <linearGradient id="ink" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#ff7b5c"/><stop offset=".55" stop-color="#c06bff"/><stop offset="1" stop-color="#4cc9f0"/></linearGradient>
+  <filter id="blur" filterUnits="userSpaceOnUse" x="-300" y="-300" width="1880" height="1060"><feGaussianBlur stdDeviation="70"/></filter>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.2" fill="#f0f6fc" opacity="0.07"/></pattern>
+  <clipPath id="card"><rect width="1280" height="460" rx="24"/></clipPath>
+  <clipPath id="screen"><rect x="695" y="95" width="532" height="312"/></clipPath>
+</defs>
+<style>
+  .sans{font-family:'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Helvetica, Arial, sans-serif} .serif{font-family:Georgia, 'Iowan Old Style', 'Times New Roman', serif} .mono{font-family:ui-monospace, 'SF Mono', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace}
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important} }
+  .term{animation:fade 17s linear infinite}
+  @keyframes fade{0%,93%{opacity:1} 97%,100%{opacity:0}}
+  .cover{animation:type 17s infinite; transform:translateX(379.2px)}
+  @keyframes type{0%,2.9%{transform:translateX(0);animation-timing-function:steps(41,end)} 12.9%,99.9%{transform:translateX(379.2px)} 100%{transform:translateX(0)}}
+  .caret{animation:blink 1s steps(1) infinite} @keyframes blink{50%{opacity:0}}
+  .blob{animation:drift 22s ease-in-out infinite alternate} .b2{animation-duration:27s;animation-delay:-9s} .b3{animation-duration:31s;animation-delay:-17s}
+  @keyframes drift{0%{transform:translate(0,0) scale(1)} 50%{transform:translate(70px,-30px) scale(1.15)} 100%{transform:translate(-50px,40px) scale(.9)}}
+  .pulse{animation:pulse 2.2s ease-out infinite; transform-box:fill-box; transform-origin:center}
+  @keyframes pulse{0%{transform:scale(1);opacity:.7} 80%,100%{transform:scale(2.8);opacity:0}}
+  .l0{animation:l0 17s infinite} @keyframes l0{0%,17.1%{opacity:0;transform:translateY(5px)} 18.5%,100%{opacity:1;transform:translateY(0)}}
+  .l1{animation:l1 17s infinite} @keyframes l1{0%,22.6%{opacity:0;transform:translateY(5px)} 24.1%,100%{opacity:1;transform:translateY(0)}}
+  .l2{animation:l2 17s infinite} @keyframes l2{0%,28.2%{opacity:0;transform:translateY(5px)} 29.7%,100%{opacity:1;transform:translateY(0)}}
+  .l3{animation:l3 17s infinite} @keyframes l3{0%,33.8%{opacity:0;transform:translateY(5px)} 35.3%,100%{opacity:1;transform:translateY(0)}}
+  .l4{animation:l4 17s infinite} @keyframes l4{0%,39.4%{opacity:0;transform:translateY(5px)} 40.9%,100%{opacity:1;transform:translateY(0)}}
+  .l5{animation:l5 17s infinite} @keyframes l5{0%,45%{opacity:0;transform:translateY(5px)} 46.5%,100%{opacity:1;transform:translateY(0)}}
+  .l6{animation:l6 17s infinite} @keyframes l6{0%,50.6%{opacity:0;transform:translateY(5px)} 52.1%,100%{opacity:1;transform:translateY(0)}}
+  .l7{animation:l7 17s infinite} @keyframes l7{0%,56.2%{opacity:0;transform:translateY(5px)} 57.6%,100%{opacity:1;transform:translateY(0)}}
+  .w0{animation:w0 5.5s infinite} @keyframes w0{0%,0%{fill:#9198a1} 2%,18%{fill:#f0f6fc} 20%,100%{fill:#9198a1}}
+  .w1{animation:w1 5.5s infinite} @keyframes w1{0%,20%{fill:#9198a1} 22%,38%{fill:#f0f6fc} 40%,100%{fill:#9198a1}}
+  .w2{animation:w2 5.5s infinite} @keyframes w2{0%,40%{fill:#9198a1} 42%,58%{fill:#f0f6fc} 60%,100%{fill:#9198a1}}
+  .w3{animation:w3 5.5s infinite} @keyframes w3{0%,60%{fill:#9198a1} 62%,78%{fill:#f0f6fc} 80%,100%{fill:#9198a1}}
+  .w4{animation:w4 5.5s infinite} @keyframes w4{0%,80%{fill:#9198a1} 82%,98%{fill:#f0f6fc} 100%,100%{fill:#9198a1}}
+</style>
+<g clip-path="url(#card)">
+  <rect width="1280" height="460" fill="url(#bg)"/>
+  <g filter="url(#blur)" opacity="0.55">
+    <circle class="blob" cx="980" cy="90" r="170" fill="#ff7b5c"/>
+    <circle class="blob b2" cx="1160" cy="380" r="160" fill="#7c5cff"/>
+    <circle class="blob b3" cx="560" cy="470" r="150" fill="#22d3ee"/>
+  </g>
+  <rect width="1280" height="460" fill="url(#dots)"/>
+</g>
+<rect x=".5" y=".5" width="1279" height="459" rx="24" fill="none" stroke="#30363d"/>
+
+<g transform="translate(64 52)">
+  <rect width="280.6" height="34" rx="17" fill="#f0f6fc" fill-opacity=".05" stroke="#30363d"/>
+  <circle class="pulse" cx="20" cy="17" r="5" fill="#3fb950"/>
+  <circle cx="20" cy="17" r="5" fill="#3fb950"/>
+  <text x="36" y="22.5" class="sans" font-size="15" fill="#f0f6fc">Open to architecture &amp; AI work</text>
+</g>
+<text x="60" y="170" class="serif" font-size="78" fill="#f0f6fc" letter-spacing="-1.5">Farhan Zaman</text>
+<text x="64" y="214" class="sans" font-size="23" font-weight="600" fill="#f0f6fc">Solution Architect · AI Engineer</text>
+<text x="64" y="244" class="sans" font-size="17" fill="#9198a1">Sr. Software Engineer @ BJIT Group · Dhaka, Bangladesh</text>
+<text x="64" y="316" class="sans" font-size="31" fill="#f0f6fc">I build <tspan fill="url(#ink)" font-weight="700">living tools</tspan>:</text>
+<text x="64" y="356" class="sans" font-size="31" fill="#f0f6fc">software with AI at its core.</text>
+<text class="w0 mono" x="64" y="404" font-size="16" fill="#9198a1">plan</text>
+<text class="mono" x="113.03999999999999" y="404" font-size="16" fill="#30363d">→</text>
+<text class="w1 mono" x="132.79999999999998" y="404" font-size="16" fill="#9198a1">build</text>
+<text class="mono" x="191.59999999999997" y="404" font-size="16" fill="#30363d">→</text>
+<text class="w2 mono" x="211.35999999999996" y="404" font-size="16" fill="#9198a1">check</text>
+<text class="mono" x="270.15999999999997" y="404" font-size="16" fill="#30363d">→</text>
+<text class="w3 mono" x="289.91999999999996" y="404" font-size="16" fill="#9198a1">fix</text>
+<text class="mono" x="329.19999999999993" y="404" font-size="16" fill="#30363d">→</text>
+<text class="w4 mono" x="348.9599999999999" y="404" font-size="16" fill="#9198a1">ship</text>
+
+<g>
+  <rect x="694" y="52" width="534" height="356" rx="16" fill="#0b0f14" stroke="#2a313c"/>
+  <path d="M694 68a16 16 0 0 1 16-16h502a16 16 0 0 1 16 16v26h-534z" fill="#12171f"/>
+  <line x1="694" y1="94" x2="1228" y2="94" stroke="#2a313c"/>
+  <circle cx="716" cy="73" r="6" fill="#ff5f57"/><circle cx="736" cy="73" r="6" fill="#febc2e"/><circle cx="756" cy="73" r="6" fill="#28c840"/>
+  <text x="961" y="78" text-anchor="middle" class="mono" font-size="13" fill="#7d8590">claude · 3d-explainer-studio</text>
+  <g class="term" clip-path="url(#screen)">
+    <text x="718" y="134" class="mono" font-size="15" xml:space="preserve"><tspan fill="#ff7b5c">❯ </tspan><tspan fill="#e6edf3">explain &quot;Why do cats land on their feet?&quot;</tspan></text>
+    <rect class="cover" x="736.3" y="118" width="391.2" height="22" fill="#0b0f14"/>
+    <text class="l0 mono" x="718" y="165" font-size="15" xml:space="preserve"><tspan fill="#a78bfa">  ◆</tspan><tspan fill="#e6edf3"> research </tspan><tspan fill="#7d8590">12 sources · 4 claims checked</tspan></text>
+    <text class="l1 mono" x="718" y="196" font-size="15" xml:space="preserve"><tspan fill="#a78bfa">  ◆</tspan><tspan fill="#e6edf3"> script   </tspan><tspan fill="#7d8590">58 s narration · 9 shots</tspan></text>
+    <text class="l2 mono" x="718" y="227" font-size="15" xml:space="preserve"><tspan fill="#a78bfa">  ◆</tspan><tspan fill="#e6edf3"> build    </tspan><tspan fill="#7d8590">shot 04 → Three.js scene</tspan></text>
+    <text class="l3 mono" x="718" y="258" font-size="15" xml:space="preserve"><tspan fill="#e3b341">  ◇</tspan><tspan fill="#e6edf3"> check    </tspan><tspan fill="#7d8590">contact sheet: tail leaves frame</tspan></text>
+    <text class="l4 mono" x="718" y="289" font-size="15" xml:space="preserve"><tspan fill="#a78bfa">  ◆</tspan><tspan fill="#e6edf3"> fix      </tspan><tspan fill="#7d8590">camera dolly 0.8 → 1.2, re-render</tspan></text>
+    <text class="l5 mono" x="718" y="320" font-size="15" xml:space="preserve"><tspan fill="#3fb950">  ✓</tspan><tspan fill="#e6edf3"> check    </tspan><tspan fill="#7d8590">9 / 9 shots pass</tspan></text>
+    <text class="l6 mono" x="718" y="351" font-size="15" xml:space="preserve"><tspan fill="#3fb950">  ✓</tspan><tspan fill="#e6edf3"> ship     </tspan><tspan fill="#7d8590">short.mp4 · thumb.png · upload.txt</tspan></text>
+    <g class="l7"><text x="718" y="382" class="mono" font-size="15" fill="#ff7b5c">❯</text>
+      <rect class="caret" x="736.3" y="369" width="9" height="17" rx="1.5" fill="#e6edf3"/></g>
+  </g>
+</g>
+</svg>

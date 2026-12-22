@@ -1,0 +1,40 @@
+name: Redraw the profile
+
+on:
+  schedule:
+    - cron: "17 0 * * *" # 06:17 in Dhaka
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [profile.json, scripts/**]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redraw
+  cancel-in-progress: true
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Draw the pictures
+        run: node scripts/build.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      - name: Commit them if anything changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Redraw the profile pictures"
+            git push
+          fi

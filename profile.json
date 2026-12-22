@@ -1,0 +1,358 @@
+{
+  "login": "FzArnob",
+  "name": "Farhan Zaman",
+  "site": "https://fzarnob.com",
+  "pill": "Open to architecture & AI work",
+  "roles": "Solution Architect · AI Engineer",
+  "where": "Sr. Software Engineer @ BJIT Group · Dhaka, Bangladesh",
+  "headline": [
+    "I build ",
+    "living tools",
+    ":",
+    "software with AI at its core."
+  ],
+  "loop": [
+    "plan",
+    "build",
+    "check",
+    "fix",
+    "ship"
+  ],
+  "terminal": {
+    "title": "claude · 3d-explainer-studio",
+    "command": "explain \"Why do cats land on their feet?\"",
+    "steps": [
+      {
+        "icon": "◆",
+        "tone": "violet",
+        "label": "research",
+        "text": "12 sources · 4 claims checked"
+      },
+      {
+        "icon": "◆",
+        "tone": "violet",
+        "label": "script",
+        "text": "58 s narration · 9 shots"
+      },
+      {
+        "icon": "◆",
+        "tone": "violet",
+        "label": "build",
+        "text": "shot 04 → Three.js scene"
+      },
+      {
+        "icon": "◇",
+        "tone": "amber",
+        "label": "check",
+        "text": "contact sheet: tail leaves frame"
+      },
+      {
+        "icon": "◆",
+        "tone": "violet",
+        "label": "fix",
+        "text": "camera dolly 0.8 → 1.2, re-render"
+      },
+      {
+        "icon": "✓",
+        "tone": "green",
+        "label": "check",
+        "text": "9 / 9 shots pass"
+      },
+      {
+        "icon": "✓",
+        "tone": "green",
+        "label": "ship",
+        "text": "short.mp4 · thumb.png · upload.txt"
+      }
+    ]
+  },
+  "lines_of_code": {
+    "label": "lines of code, all-time",
+    "since": "2026-12-07",
+    "base": 1360000,
+    "per_workday": 1200,
+    "yearly_step": 200,
+    "workdays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "utc_offset": 6
+  },
+  "career_start": "2021-09-01",
+  "stack": [
+    {
+      "title": "Ship and run",
+      "line": "installers, CI, cloud",
+      "tools": [
+        "GitHub Actions",
+        "Docker",
+        "Kubernetes",
+        "GCP",
+        "AWS",
+        "Serverless / edge",
+        "Sigstore",
+        "PyInstaller"
+      ]
+    },
+    {
+      "title": "Product",
+      "line": "what people touch",
+      "tools": [
+        "Spring Boot",
+        "FastAPI",
+        "Node.js",
+        "React",
+        "TypeScript",
+        "Three.js",
+        "Electron",
+        "Flutter"
+      ]
+    },
+    {
+      "title": "Agents and Claude",
+      "line": "plan, write, check",
+      "tools": [
+        "Claude Opus",
+        "Claude Code",
+        "Claude API",
+        "Tool use",
+        "JSON-schema output",
+        "Gemini",
+        "Groq",
+        "Web research"
+      ]
+    },
+    {
+      "title": "Models",
+      "line": "tuned, cloned, local",
+      "tools": [
+        "PyTorch",
+        "Transformers",
+        "CosyVoice3",
+        "Z-Image-Turbo",
+        "Real-ESRGAN",
+        "ONNX Runtime",
+        "OpenCV"
+      ]
+    },
+    {
+      "title": "Data",
+      "line": "what the system knows",
+      "tools": [
+        "Oracle",
+        "PostgreSQL",
+        "MySQL",
+        "SQLite",
+        "BigQuery",
+        "DynamoDB",
+        "Firestore",
+        "pandas"
+      ]
+    }
+  ],
+  "cards": [
+    {
+      "slug": "3d-explainer-studio",
+      "name": "3D Explainer Studio",
+      "group": "living-tools",
+      "status": "In use",
+      "tagline": "Topic in, finished 3D explainer out. Claude writes every shot as a Three.js scene, then checks and fixes its own renders.",
+      "metric": {
+        "value": "1 topic",
+        "label": "→ video, thumbnail and upload text"
+      },
+      "chips": [
+        "Claude Opus",
+        "Claude Code",
+        "Three.js",
+        "Blender",
+        "ffmpeg"
+      ],
+      "href": "https://fzarnob.com/work/3d-explainer-studio",
+      "repo": "private"
+    },
+    {
+      "slug": "golpo-studio",
+      "name": "Golpo Studio",
+      "group": "living-tools",
+      "status": "In use",
+      "tagline": "Animated Bangla story videos from a three-line idea, spoken in natural Bangla voices, including my own cloned voice.",
+      "metric": {
+        "value": "~10 min",
+        "label": "from idea to a finished 1080p video"
+      },
+      "chips": [
+        "Claude Code",
+        "CosyVoice3",
+        "PyTorch",
+        "Playwright",
+        "ffmpeg"
+      ],
+      "href": "https://fzarnob.com/work/golpo-studio",
+      "repo": "private"
+    },
+    {
+      "slug": "ai-ink-studio",
+      "name": "AI Ink Studio",
+      "group": "living-tools",
+      "status": "In use",
+      "tagline": "Drawing-timelapse reels that plan, make and post themselves to YouTube, TikTok, Instagram and Facebook.",
+      "metric": {
+        "value": "106 s",
+        "label": "to make a 20-second 1080p reel"
+      },
+      "chips": [
+        "Claude Opus",
+        "Z-Image-Turbo",
+        "DWPose",
+        "FastAPI",
+        "Electron"
+      ],
+      "href": "https://fzarnob.com/work/ai-ink-studio",
+      "repo": "private"
+    },
+    {
+      "slug": "adit",
+      "name": "Adit",
+      "group": "models-agents",
+      "status": "In use",
+      "tagline": "Finds every kill in hours of Valorant footage and cuts a montage with one kill landing on every beat.",
+      "metric": {
+        "value": "99.91%",
+        "label": "accuracy on 4,320 held-out windows"
+      },
+      "chips": [
+        "PyTorch",
+        "ONNX Runtime",
+        "OpenCV",
+        "librosa",
+        "Electron"
+      ],
+      "href": "https://fzarnob.com/work/adit",
+      "repo": "private"
+    },
+    {
+      "slug": "syncbot",
+      "name": "SyncBot",
+      "group": "models-agents",
+      "status": "Live",
+      "tagline": "The assistant on my site. Every question goes to the fastest free model with quota left; if all are busy, one runs in your browser.",
+      "metric": {
+        "value": "$0",
+        "label": "a month to run, on free tiers"
+      },
+      "chips": [
+        "Gemini",
+        "Groq",
+        "OpenRouter",
+        "WebLLM",
+        "Edge functions"
+      ],
+      "href": "https://github.com/FzArnob/fzarnob.com",
+      "repo": "public"
+    },
+    {
+      "slug": "simba",
+      "name": "Simba",
+      "group": "models-agents",
+      "status": "Research",
+      "tagline": "My first fine-tune: DialoGPT-large trained on real e-commerce support chats to answer customers like a support agent.",
+      "metric": null,
+      "chips": [
+        "PyTorch",
+        "Transformers",
+        "DialoGPT",
+        "pandas",
+        "Jupyter"
+      ],
+      "href": "https://github.com/FzArnob/Chatbot-Simba",
+      "repo": "public"
+    },
+    {
+      "slug": "cutetube",
+      "name": "CuteTube",
+      "group": "products",
+      "status": "Released",
+      "tagline": "Browse YouTube, Instagram, Facebook and TikTok without ads, and save a video, a playlist or a whole channel in one click.",
+      "metric": {
+        "value": "0",
+        "label": "accounts, ads or trackers"
+      },
+      "chips": [
+        "Python",
+        "WebView2",
+        "React",
+        "yt-dlp",
+        "adblock-rust"
+      ],
+      "href": "https://github.com/FzArnob/cutetube",
+      "repo": "public"
+    },
+    {
+      "slug": "cutemute",
+      "name": "CuteMute",
+      "group": "products",
+      "status": "Released",
+      "tagline": "One key mutes your microphone, and a badge sits on top of everything so you're never live by accident.",
+      "metric": {
+        "value": "~3 ms",
+        "label": "from keypress to muted"
+      },
+      "chips": [
+        "Python stdlib",
+        "Win32 ctypes",
+        "PyInstaller",
+        "Sigstore"
+      ],
+      "href": "https://github.com/FzArnob/cute-mute",
+      "repo": "public"
+    },
+    {
+      "slug": "silicon-agent",
+      "name": "Silicon Agent",
+      "group": "models-agents",
+      "status": "Prototype",
+      "tagline": "Plans a month of posts for a social channel on local models, as a plansheet I can edit, then posts them to four platforms.",
+      "metric": {
+        "value": "4",
+        "label": "platforms posted to from one plansheet"
+      },
+      "chips": [
+        "Qwen3-VL",
+        "Gemma",
+        "FastAPI",
+        "SQLite",
+        "Electron"
+      ],
+      "href": "https://github.com/FzArnob/silicon-agent",
+      "repo": "public"
+    },
+    {
+      "slug": "tally",
+      "name": "Tally",
+      "group": "products",
+      "status": "In development",
+      "tagline": "Books for small shops and makers: what's in stock, what things cost to make, and who owes what.",
+      "metric": {
+        "value": "3",
+        "label": "rebuilds: PHP, then Flutter, now React"
+      },
+      "chips": [
+        "React 19",
+        "TypeScript",
+        "Vite",
+        "Google Sign-In"
+      ],
+      "href": "https://github.com/FzArnob/tally",
+      "repo": "public"
+    }
+  ],
+  "groups": {
+    "living-tools": "Living tool",
+    "models-agents": "Model & agent",
+    "products": "Open source"
+  }
+}
