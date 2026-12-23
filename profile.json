@@ -2,7 +2,6 @@
   "login": "FzArnob",
   "name": "Farhan Zaman",
   "site": "https://fzarnob.com",
-  "kicker": "Farhan Zaman · Solution Architect & AI Engineer",
   "headline": [
     "I build {living tools}:",
     "software with AI",
@@ -17,7 +16,10 @@
     "ship"
   ],
   "lines_of_code": {
-    "label": "lines of code, all-time",
+    "label": [
+      "lines of code written,",
+      "generated or reviewed"
+    ],
     "since": "2026-12-07",
     "base": 1360000,
     "per_workday": 1200,
@@ -32,75 +34,209 @@
     "utc_offset": 6
   },
   "career_start": "2021-09-01",
+  "experience": [
+    {
+      "when": "2021 – 2022",
+      "role": "Full Stack Engineer",
+      "org": "Doodle Inc.",
+      "line": "Feeds and search for the Tribel social network, and its backend moved to serverless on AWS."
+    },
+    {
+      "when": "2022 – 2025",
+      "role": "Software Engineer",
+      "org": "BJIT Group",
+      "line": "Backend for Pocketalk Ventana, the device-management platform behind Pocketalk translators, on Java, Spring Boot and GCP."
+    },
+    {
+      "when": "2025 – now",
+      "role": "Senior Software Engineer",
+      "org": "BJIT Group",
+      "line": "Solution architecture and AI engineering for Japanese enterprises: AI platforms and legacy-to-web migrations.",
+      "now": true
+    },
+    {
+      "when": "2025 – now",
+      "role": "Independent",
+      "org": "Own products",
+      "line": "Living tools, models and desktop apps I design, build and run myself, in daily use.",
+      "now": true
+    }
+  ],
   "stack": [
     {
-      "title": "Ship and run",
-      "line": "installers, CI, cloud",
-      "tools": [
-        "GitHub Actions",
-        "Docker",
-        "Kubernetes",
-        "GCP",
-        "AWS",
-        "Serverless / edge",
-        "Sigstore",
-        "PyInstaller"
+      "title": "Languages",
+      "now": [
+        "Java",
+        "Python",
+        "TypeScript",
+        "Rust",
+        "SQL"
+      ],
+      "before": [
+        "JavaScript",
+        "PHP"
       ]
     },
     {
-      "title": "Product",
-      "line": "what people touch",
-      "tools": [
+      "title": "Backend",
+      "now": [
         "Spring Boot",
         "FastAPI",
         "Node.js",
-        "React",
-        "TypeScript",
-        "Three.js",
-        "Electron",
-        "Flutter"
+        "Hibernate / JPA",
+        "Spring Security",
+        "SQLAlchemy",
+        "Gradle / Maven"
+      ],
+      "before": [
+        "Express",
+        "GraphQL",
+        "JWT / OAuth",
+        "Apache POI"
       ]
     },
     {
-      "title": "Agents and Claude",
-      "line": "plan, write, check",
-      "tools": [
-        "Claude Opus",
+      "title": "Frontend",
+      "now": [
+        "React",
+        "Vite",
+        "Redux Toolkit",
+        "Ant Design",
+        "Tailwind CSS",
+        "Three.js"
+      ],
+      "before": [
+        "Redux",
+        "jQuery",
+        "HTML / CSS"
+      ]
+    },
+    {
+      "title": "Desktop and mobile",
+      "now": [
+        "Tauri",
+        "Electron",
+        "WebView2",
+        "PyInstaller / Inno Setup"
+      ],
+      "before": [
+        "Flutter",
+        "JavaFX",
+        "Android"
+      ]
+    },
+    {
+      "title": "AI and agents",
+      "now": [
         "Claude Code",
         "Claude API",
+        "MCP",
         "Tool use",
         "JSON-schema output",
         "Gemini",
         "Groq",
-        "Web research"
+        "OpenRouter",
+        "Vertex AI",
+        "Azure OpenAI",
+        "Azure Speech",
+        "WebLLM",
+        "Gemma / Qwen (local)"
+      ],
+      "before": [
+        "GitHub Copilot",
+        "Codex"
       ]
     },
     {
-      "title": "Models",
-      "line": "tuned, cloned, local",
-      "tools": [
+      "title": "Models and media",
+      "now": [
         "PyTorch",
-        "Transformers",
+        "ONNX Runtime",
         "CosyVoice3",
         "Z-Image-Turbo",
+        "DWPose",
         "Real-ESRGAN",
-        "ONNX Runtime",
-        "OpenCV"
+        "OpenCV",
+        "ffmpeg",
+        "Blender",
+        "Playwright"
+      ],
+      "before": [
+        "Transformers fine-tuning",
+        "YOLOv3",
+        "librosa"
       ]
     },
     {
       "title": "Data",
-      "line": "what the system knows",
-      "tools": [
+      "now": [
         "Oracle",
         "PostgreSQL",
-        "MySQL",
         "SQLite",
+        "MySQL"
+      ],
+      "before": [
         "BigQuery",
         "DynamoDB",
         "Firestore",
-        "pandas"
+        "pandas / NumPy"
       ]
+    },
+    {
+      "title": "Cloud and DevOps",
+      "now": [
+        "Docker",
+        "GitHub Actions",
+        "nginx",
+        "Serverless / edge",
+        "GitLab / Gerrit"
+      ],
+      "before": [
+        "GCP",
+        "AWS Lambda / AppSync",
+        "Kubernetes",
+        "Vercel"
+      ]
+    },
+    {
+      "title": "Quality",
+      "now": [
+        "JUnit / Mockito",
+        "JaCoCo",
+        "Parity testing",
+        "OWASP / OSV scans",
+        "Sigstore"
+      ],
+      "before": [
+        "Selenium",
+        "ESLint / Prettier"
+      ]
+    }
+  ],
+  "living_loop": [
+    {
+      "step": "Idea",
+      "line": "a topic or a three-line brief"
+    },
+    {
+      "step": "Plan",
+      "line": "Claude researches and plans each step"
+    },
+    {
+      "step": "Build",
+      "line": "it writes the scene, script or code"
+    },
+    {
+      "step": "Check",
+      "line": "does it match the brief?"
+    },
+    {
+      "step": "Fix",
+      "line": "redo only the part that is wrong"
+    },
+    {
+      "step": "Ship",
+      "line": "rendered and posted on its own"
     }
   ],
   "cards": [
@@ -183,126 +319,12 @@
       ],
       "href": "https://fzarnob.com/work/adit",
       "repo": "private"
-    },
-    {
-      "slug": "syncbot",
-      "name": "SyncBot",
-      "group": "models-agents",
-      "status": "Live",
-      "tagline": "The assistant on my site. Each question goes to the fastest free model with quota left, or to one in your browser.",
-      "metric": {
-        "value": "$0",
-        "label": "a month to run, on free tiers"
-      },
-      "chips": [
-        "Gemini",
-        "Groq",
-        "OpenRouter",
-        "WebLLM",
-        "Edge functions"
-      ],
-      "href": "https://github.com/FzArnob/fzarnob.com",
-      "repo": "public"
-    },
-    {
-      "slug": "simba",
-      "name": "Simba",
-      "group": "models-agents",
-      "status": "Research",
-      "tagline": "My first fine-tune: DialoGPT-large trained on real e-commerce support chats to answer customers like a support agent.",
-      "metric": null,
-      "chips": [
-        "PyTorch",
-        "Transformers",
-        "DialoGPT",
-        "pandas",
-        "Jupyter"
-      ],
-      "href": "https://github.com/FzArnob/Chatbot-Simba",
-      "repo": "public"
-    },
-    {
-      "slug": "cutetube",
-      "name": "CuteTube",
-      "group": "products",
-      "status": "Released",
-      "tagline": "Browse YouTube, Instagram, Facebook and TikTok without ads, and save a video, a playlist or a whole channel in one click.",
-      "metric": {
-        "value": "0",
-        "label": "accounts, ads or trackers"
-      },
-      "chips": [
-        "Python",
-        "WebView2",
-        "React",
-        "yt-dlp",
-        "adblock-rust"
-      ],
-      "href": "https://github.com/FzArnob/cutetube",
-      "repo": "public"
-    },
-    {
-      "slug": "cutemute",
-      "name": "CuteMute",
-      "group": "products",
-      "status": "Released",
-      "tagline": "One key mutes your microphone, and a badge sits on top of everything so you're never live by accident.",
-      "metric": {
-        "value": "~3 ms",
-        "label": "from keypress to muted"
-      },
-      "chips": [
-        "Python stdlib",
-        "Win32 ctypes",
-        "PyInstaller",
-        "Sigstore"
-      ],
-      "href": "https://github.com/FzArnob/cute-mute",
-      "repo": "public"
-    },
-    {
-      "slug": "silicon-agent",
-      "name": "Silicon Agent",
-      "group": "models-agents",
-      "status": "Prototype",
-      "tagline": "Plans a month of posts for a social channel on local models, as a plansheet I can edit, then posts them to four platforms.",
-      "metric": {
-        "value": "4",
-        "label": "platforms posted to from one plansheet"
-      },
-      "chips": [
-        "Qwen3-VL",
-        "Gemma",
-        "FastAPI",
-        "SQLite",
-        "Electron"
-      ],
-      "href": "https://github.com/FzArnob/silicon-agent",
-      "repo": "public"
-    },
-    {
-      "slug": "tally",
-      "name": "Tally",
-      "group": "products",
-      "status": "In development",
-      "tagline": "Books for small shops and makers: what's in stock, what things cost to make, and who owes what.",
-      "metric": {
-        "value": "3",
-        "label": "rebuilds: PHP, then Flutter, now React"
-      },
-      "chips": [
-        "React 19",
-        "TypeScript",
-        "Vite",
-        "Google Sign-In"
-      ],
-      "href": "https://github.com/FzArnob/tally",
-      "repo": "public"
     }
   ],
   "groups": {
     "living-tools": "Living tool",
-    "models-agents": "Model & agent",
-    "products": "Open source"
-  }
+    "models-agents": "Model & agent"
+  },
+  "github_since": 2020,
+  "experience_note": "Dhaka, Bangladesh · since 2021"
 }

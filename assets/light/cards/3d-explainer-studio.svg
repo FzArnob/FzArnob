@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="296" viewBox="0 0 600 296" role="img" aria-label="3D Explainer Studio (In use, private repo): Topic in, finished 3D explainer out. Claude writes every shot as a Three.js scene, then checks and fixes its own renders.">
+<title>3D Explainer Studio (In use, private repo): Topic in, finished 3D explainer out. Claude writes every shot as a Three.js scene, then checks and fixes its own renders.</title>
+<style>
+  .sans{font-family:Geist, Inter, 'Segoe UI Variable Display', 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'Geist Mono', ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, Menlo, monospace}
+  .pulse{animation:pulse 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+  @keyframes pulse{0%{transform:scale(1);opacity:.6} 80%,100%{transform:scale(2.8);opacity:0}}
+  @media (prefers-reduced-motion: reduce){ *{animation:none !important} }
+</style>
+<rect x=".5" y=".5" width="599" height="295" rx="20" fill="#ffffff" stroke="rgba(20,22,31,.2)"/>
+<rect x="34" y="0" width="56" height="2" fill="#00b39a"/>
+<line x1="34" y1="39.1" x2="60" y2="39.1" stroke="#00b39a" stroke-opacity=".7"/>
+<text x="72" y="44" class="mono" font-size="14" letter-spacing="2.8" fill="#00b39a">LIVING TOOL</text>
+<circle class="pulse" cx="499.1" cy="39" r="3.8" fill="#00b39a"/><circle cx="499.1" cy="39" r="3.8" fill="#00b39a"/>
+<text x="566" y="44" text-anchor="end" class="mono" font-size="15" fill="#464c5f">In use</text>
+<text x="34" y="98" class="sans" font-size="32" font-weight="700" letter-spacing="-.8" fill="#14161f">3D Explainer Studio</text>
+<text x="34" y="134" class="sans" font-size="18.5" fill="#676d82">Topic in, finished 3D explainer out. Claude writes every</text>
+<text x="34" y="160" class="sans" font-size="18.5" fill="#676d82">shot as a Three.js scene, then checks and fixes its own</text>
+<text x="34" y="186" class="sans" font-size="18.5" fill="#676d82">renders.</text>
+<text x="34" y="232" class="sans" font-size="28" font-weight="700" letter-spacing="-.5" fill="#00b39a">1 topic<tspan dx="10" font-size="17" font-weight="400" letter-spacing="0" fill="#676d82">→ video, thumbnail and upload text</tspan></text>
+<line x1="34" y1="249" x2="566" y2="249" stroke="rgba(20,22,31,.1)"/>
+<text x="34" y="271" class="mono" font-size="15" fill="#464c5f">Claude Opus  ·  Claude Code  ·  Three.js</text>
+<g transform="translate(436.2 257.5)"><rect x=".5" y="6" width="10" height="8" rx="1.6" fill="#676d82"/><path d="M2.6 6V4.2a2.9 2.9 0 0 1 5.8 0V6" fill="none" stroke="#676d82" stroke-width="1.5"/></g>
+<text x="566" y="271" text-anchor="end" class="mono" font-size="15" fill="#676d82">private repo</text>
+</svg>
