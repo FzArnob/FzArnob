@@ -374,9 +374,9 @@ function bot(x, y, h, id = 'b') {
 // ---------------------------------------------------------------- badges
 
 /*
- * Two of the links under the hero, drawn here in the badge style the others
- * get from shields.io (28 px tall, Verdana capitals, the logo in teal):
- * shields.io no longer has a LinkedIn logo, and Ask my AI carries SyncBot.
+ * The links under the hero, drawn here in shields.io's badge style (28 px
+ * tall, Verdana capitals, the logo in the look's colour), so each has a light
+ * and a dark copy GitHub can choose between; Ask my AI carries SyncBot.
  */
 const LINKEDIN = 'M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.064 2.064 0 1 1 0-4.128 2.064 2.064 0 0 1 0 4.128zM7.119 20.452H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z';
 
@@ -390,7 +390,15 @@ function badge(label, textLength, logoW, logo, css = '') {
 `;
 }
 
-const linkedinBadge = () => badge('LINKEDIN', 67, 14, `<svg x="9" y="7" width="14" height="14" viewBox="0 0 24 24"><path fill="${C.signal}" d="${LINKEDIN}"/></svg>`);
+/** The other links' logos, from shields.io (simple-icons), and their text widths there. */
+const LOGOS = {
+  web: { label: 'FZARNOB.COM', textLength: 95.75, d: 'M12 0C8.21 0 4.831 1.757 2.632 4.501l3.953 6.848A5.454 5.454 0 0 1 12 6.545h10.691A12 12 0 0 0 12 0zM1.931 5.47A11.943 11.943 0 0 0 0 12c0 6.012 4.42 10.991 10.189 11.864l3.953-6.847a5.45 5.45 0 0 1-6.865-2.29zm13.342 2.166a5.446 5.446 0 0 1 1.45 7.09l.002.001h-.002l-5.344 9.257c.206.01.413.016.621.016 6.627 0 12-5.373 12-12 0-1.54-.29-3.011-.818-4.364zM12 16.364a4.364 4.364 0 1 1 0-8.728 4.364 4.364 0 0 1 0 8.728Z' },
+  mail: { label: 'FZ.ARNOB@GMAIL.COM', textLength: 154.5, d: 'M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z' },
+  leetcode: { label: 'LEETCODE', textLength: 67, d: 'M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.003-1.955a1.378 1.378 0 0 0-1.951-.003l-2.396 2.392a3.021 3.021 0 0 1-4.205.038l-.02-.019-4.276-4.193c-.652-.64-.972-1.469-.948-2.263a2.68 2.68 0 0 1 .066-.523 2.545 2.545 0 0 1 .619-1.164L9.13 8.114c1.058-1.134 3.204-1.27 4.43-.278l3.501 2.831c.593.48 1.461.387 1.94-.207a1.384 1.384 0 0 0-.207-1.943l-3.5-2.831c-.8-.647-1.766-1.045-2.774-1.202l2.015-2.158A1.384 1.384 0 0 0 13.483 0zm-2.866 12.815a1.38 1.38 0 0 0-1.38 1.382 1.38 1.38 0 0 0 1.38 1.382H20.79a1.38 1.38 0 0 0 1.38-1.382 1.38 1.38 0 0 0-1.38-1.382z' },
+  codeforces: { label: 'CODEFORCES', textLength: 86.5, d: 'M4.5 7.5C5.328 7.5 6 8.172 6 9v10.5c0 .828-.672 1.5-1.5 1.5h-3C.673 21 0 20.328 0 19.5V9c0-.828.673-1.5 1.5-1.5h3zm9-4.5c.828 0 1.5.672 1.5 1.5v15c0 .828-.672 1.5-1.5 1.5h-3c-.827 0-1.5-.672-1.5-1.5v-15c0-.828.673-1.5 1.5-1.5h3zm9 7.5c.828 0 1.5.672 1.5 1.5v7.5c0 .828-.672 1.5-1.5 1.5h-3c-.828 0-1.5-.672-1.5-1.5V12c0-.828.672-1.5 1.5-1.5h3z' },
+  linkedin: { label: 'LINKEDIN', textLength: 67, d: LINKEDIN },
+};
+const logoBadge = (k) => badge(LOGOS[k].label, LOGOS[k].textLength, 14, `<svg x="9" y="7" width="14" height="14" viewBox="0 0 24 24"><path fill="${C.signal}" d="${LOGOS[k].d}"/></svg>`);
 const askBadge = () => badge('ASK MY AI', 70.25, 16.5, bot(9, 4, 20, 'bb'), BOT_CSS.replace('translateY(-12px)', 'translateY(-10px)'));
 
 // ---------------------------------------------------------------- live numbers
@@ -712,7 +720,7 @@ for (const [dir, look] of [['', DARK], ['light/', LIGHT]]) {
   C = look;
   await rm(join(OUT, dir, 'cards'), { recursive: true, force: true });
   await save(`${dir}hero.svg`, hero());
-  await save(`${dir}badges/linkedin.svg`, linkedinBadge());
+  for (const k of Object.keys(LOGOS)) await save(`${dir}badges/${k}.svg`, logoBadge(k));
   await save(`${dir}badges/ask.svg`, askBadge());
   await save(`${dir}experience.svg`, experience());
   await save(`${dir}stacks.svg`, stacks());
